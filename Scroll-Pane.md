@@ -36,10 +36,12 @@ Add it to a style sheet, and add the style sheet to your application either [pro
         -fx-background-radius: 1.0;
     }
     
+    /* Up- and Down-Button Padding */
     .scroll-bar:vertical > .increment-button, .scroll-bar:vertical > .decrement-button {
         -fx-padding: 5 2 5 2;
     }
     
+    /* Left- and Right-Button Padding */
     .scroll-bar:horizontal > .increment-button, .scroll-bar:horizontal > .decrement-button {
         -fx-padding: 2 5 2 5;
     }
@@ -52,18 +54,22 @@ Add it to a style sheet, and add the style sheet to your application either [pro
         -fx-background-color: rgb(150.0, 150.0, 150.0);
     }
     
+    /* Up Arrow */
     .scroll-bar:vertical > .increment-button > .increment-arrow {
         -fx-shape: "M298 426h428l-214 214z";
     }
     
+    /* Down Arrow */
     .scroll-bar:vertical > .decrement-button > .decrement-arrow {
         -fx-shape: "M298 598l214-214 214 214h-428z";
     }
-    
+
+    /* Right Arrow */    
     .scroll-bar:horizontal > .increment-button > .increment-arrow {
         -fx-shape: "M0 428l0 -428l214 214l-214 214z";
     }
     
+    /* Left Arrow */
     .scroll-bar:horizontal > .decrement-button > .decrement-arrow {
         -fx-shape: "M214 0l0 428l-214 -214l214 -214z";
     }
