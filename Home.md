@@ -9,7 +9,7 @@ Welcome to the JFoenix wiki!
 * Progress Bar
 * Radio Button
 * Rippler
-* [Scroll Pane](../Scroll-Pane)
+* [Scroll Pane](Scroll-Pane)
 * Slider
 * Spinner
 * Tab Pane
