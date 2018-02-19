@@ -1,13 +1,14 @@
 # Scroll Pane
 
-* [JFXScrollBar](#JFXScrollBar)
+* [JFXScrollBar](#jfxscrollbar)
 * [Styling Scroll Bars](#styling-scroll-bars)
 
 ## JFXScrollBar
 The `JFXScrollBar` is a material design compliant implementation of a scroll bar.
 
 DEMO: 
-![JFXScrollPane Demo](example.com)
+
+[![JFXScrollPane Demo]][JFXScrollPane Demo]
 
 
 
@@ -89,3 +90,4 @@ Add it to a style sheet, and add the style sheet to your application either [pro
 
 [programmatically]: https://docs.oracle.com/javase/8/javafx/user-interface-tutorial/apply-css.htm#JFXUI717
 [FXML]: https://stackoverflow.com/a/28523269/5432315
+[JFXScrollPane Demo]: https://i.imgur.com/UlJRZRO.gif
