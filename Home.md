@@ -1,5 +1,8 @@
 Welcome to the JFoenix wiki!
 
+* [Basic Components](#basic-components)
+* [Advanced Components](#advanced-components)
+
 ### Basic Components
 * Button
 * Check Box
