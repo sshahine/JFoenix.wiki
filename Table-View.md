@@ -11,4 +11,4 @@ If you want a [`TableView`] that matches the JFoenix look, adding the following 
 
 
 [`TableView`]: https://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/TableView.html
-[`JFXTreeTableView`]: jfoenix/src/main/java/com/jfoenix/controls/JFXTreeTableView.java
+[`JFXTreeTableView`]: ../jfoenix/src/main/java/com/jfoenix/controls/JFXTreeTableView.java
