@@ -2,6 +2,7 @@ Welcome to the JFoenix wiki!
 
 * [Basic Components](#basic-components)
 * [Advanced Components](#advanced-components)
+* [Trying the Demo](#trying-the-demo)
 
 ### Basic Components
 * Button
@@ -29,3 +30,34 @@ Welcome to the JFoenix wiki!
 * Popup
 * Snack Bar
 * Tree Table View
+
+### Trying the Demo
+You can try JFoenix Controls out for yourself!
+
+To do so, first you'll have to **[clone]** or **[download] and unizp** the [JFoenix Repo].
+
+Once you've got it cloned or downloaded and unzipped,
+
+1. **Open up a command prompt** 
+    1. <kbd>![windows key](http://i.stack.imgur.com/MB2Nl.jpg)</kbd>+<kbd>R</kbd>
+    1. Type `cmd`
+    1. Hit <kbd>Enter</kbd>
+
+2. **Navigate to the project root**
+    1. Note the file path to your JFoenix folder
+    2. Type `cd ` (which stands for **c**hange **d**irectory) and type the path.
+    3. You'll end up with something like 
+        1. `cd C:\Users\YourUserName\IdeaProjects\JFoenix` or 
+        2. `cd C:\Users\YourUserName\Downloads\JFoenix-master\JFoenix-master\`
+    4. Hit <kbd>Enter</kbd>
+
+3. **Type `gradlew run` and hit enter.**
+    1. (This uses the **gradle w**rapper to build JFoenix and then run the main demo. [Gradle] is a build system. The [gradle wrapper] automatically downloads the right version of gradle for you.)
+
+4. **Tadah!**
+
+[clone]: https://help.github.com/articles/cloning-a-repository/
+[download]: https://github.com/jfoenixadmin/JFoenix/archive/master.zip
+[JFoenix Repo]: https://github.com/jfoenixadmin/JFoenix/
+[gradle wrapper]: https://medium.com/@bherbst/understanding-the-gradle-wrapper-a62f35662ab7
+[Gradle]: https://stackoverflow.com/a/24828666/5432315
