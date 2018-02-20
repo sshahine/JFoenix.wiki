@@ -55,6 +55,7 @@ Once you've got it cloned or downloaded and unzipped,
     1. (This uses the **gradle w**rapper to build JFoenix and then run the main demo. [Gradle] is a build system. The [gradle wrapper] automatically downloads the right version of gradle for you.)
 
 4. **Tadah!**
+![Demo demonstration](https://i.imgur.com/hdYFj4d.gif)
 
 [clone]: https://help.github.com/articles/cloning-a-repository/
 [download]: https://github.com/jfoenixadmin/JFoenix/archive/master.zip
