@@ -1,10 +1,11 @@
 # Scroll Pane
 
-* [JFXScrollBar](#jfxscrollbar)
+* [JFXScrollPane](#jfxscrollpane)
 * [Styling Scroll Bars](#styling-scroll-bars)
+* [Smooth Scrolling](#smooth-scrolling)
 
-## JFXScrollBar
-The `JFXScrollBar` is a material design compliant implementation of a scroll bar.
+## JFXScrollPane
+The `JFXScrollPane` is a material design compliant implementation of a scroll pane.
 
 DEMO: 
 
@@ -13,7 +14,7 @@ DEMO:
 
 
 ## Styling Scroll Bars
-To give **any** scroll pane the material design look you can use something like the following CSS.
+To give **any** scroll pane those fancy looking scroll bars (that match the the material design look) you can use something like the following CSS.
 
 Add it to a style sheet, and add the style sheet to your application either [programmatically] or in [FXML]
 
@@ -92,6 +93,11 @@ Add it to a style sheet, and add the style sheet to your application either [pro
     .scroll-pane .corner {
         -fx-background-insets: 0;
     }
+
+### Smooth Scrolling
+There is a smooth scrolling utility method that can apply smooth scrolling to *any* scroll pane JFX or otherwise:
+
+`JFXScrollPane.smoothScrolling(anyScrollPane);`
     
 
 [programmatically]: https://docs.oracle.com/javase/8/javafx/user-interface-tutorial/apply-css.htm#JFXUI717
