@@ -3,7 +3,7 @@
 * [Styling JFXButton](#styling-jfxbutton)
 
 ## JFXToggleButton
-The `JFXToggleButton` is a [material design compliant](https://material.io/guidelines/components/buttons.html#) implementation of a toggle button for JavaFX.
+The `JFXToggleButton` is a [material design compliant](https://material.io/guidelines/components/selection-controls.html#selection-controls-switch) implementation of a switch for JavaFX.
 
 ![Alt text](http://jfoenix.com/gif/toggle-button.gif "Toggle Button Demo")
 
