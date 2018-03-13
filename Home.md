@@ -5,7 +5,7 @@ Welcome to the JFoenix wiki!
 * [Trying the Demo](#trying-the-demo)
 
 ### Basic Components
-* Button
+* [Button](Button)
 * Check Box
 * Combo Box
 * Hamburger
