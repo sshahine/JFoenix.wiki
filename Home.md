@@ -17,7 +17,7 @@ Welcome to the JFoenix wiki!
 * Slider
 * Spinner
 * Tab Pane
-* Toggle Button
+* [Toggle Button](Toggle-Button)
 
 ### Advanced Components
 * Badge
