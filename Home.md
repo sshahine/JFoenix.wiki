@@ -6,7 +6,7 @@ Welcome to the JFoenix wiki!
 
 ### Basic Components
 * [Button](Button)
-* Check Box
+* [Check Box](Checkbox)
 * Combo Box
 * Hamburger
 * Input Fields
