@@ -12,7 +12,7 @@
     * Slider
     * Spinner
     * Tab Pane
-    * Toggle Button
+    * [Toggle Button](Toggle-Button)
 * **Advanced Components**
     * Badge
     * Decorator
