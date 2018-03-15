@@ -9,7 +9,7 @@
     * Radio Button
     * Rippler
     * [Scroll Pane](Scroll-Pane)
-    * Slider
+    * [Slider](Slider)
     * Spinner
     * Tab Pane
     * [Toggle Button](Toggle-Button)
