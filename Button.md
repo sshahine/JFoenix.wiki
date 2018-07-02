@@ -1,5 +1,5 @@
 # Button
-* [JFXButton](#JFXButton)
+* [JFXButton](#jfxbutton)
 * [Styling JFXButton](#styling-jfxbutton)
 
 ## JFXButton
