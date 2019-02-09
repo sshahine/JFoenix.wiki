@@ -1,1 +1,0 @@
-How can I control text in the slider button?
