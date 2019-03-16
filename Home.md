@@ -36,7 +36,7 @@ Welcome to the JFoenix wiki!
 ### Trying the Demo
 You can try JFoenix Controls out for yourself!
 
-To do so, first you'll have to **[clone]** or **[download] and unizp** the [JFoenix Repo].
+To do so, first you'll have to **[clone]** or **[download] and unzip** the [JFoenix Repo].
 
 Once you've got it cloned or downloaded and unzipped,
 
