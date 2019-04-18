@@ -36,16 +36,18 @@ Welcome to the JFoenix wiki!
 ### Trying the Demo
 You can try JFoenix Controls out for yourself!
 
-To do so, first you'll have to **[clone]** or **[download] and unzip** the [JFoenix Repo].
+To do so,
+
+1.  First you'll have to **[clone]** or **[download] and unzip** the [JFoenix Repo].
 
 Once you've got it cloned or downloaded and unzipped,
 
-1. **Open up a command prompt** 
+2. **Open up a command prompt** 
     1. <kbd>![windows key](http://i.stack.imgur.com/MB2Nl.jpg)</kbd>+<kbd>R</kbd>
     1. Type `cmd`
     1. Hit <kbd>Enter</kbd>
 
-2. **Navigate to the project root**
+3. **Navigate to the project root**
     1. Note the file path to your JFoenix folder
     2. Type `cd ` (which stands for **c**hange **d**irectory) and type the path.
     3. You'll end up with something like 
@@ -53,10 +55,10 @@ Once you've got it cloned or downloaded and unzipped,
         2. `cd C:\Users\YourUserName\Downloads\JFoenix-master\JFoenix-master\`
     4. Hit <kbd>Enter</kbd>
 
-3. **Type `gradlew run` and hit enter (on linux and mac, type: `./gradle run`).**
+4. **Type `gradlew run` and hit enter (on linux and mac, type: `./gradle run`).**
     1. (This uses the **gradle w**rapper to build JFoenix and then run the main demo. [Gradle] is a build system. The [gradle wrapper] automatically downloads the right version of gradle for you.)
 
-4. **Tadah!**
+5. **Tadah!**
 
 ![Demo demonstration](https://i.imgur.com/hdYFj4d.gif)
 
