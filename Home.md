@@ -42,7 +42,7 @@ To do so,
 
 Once you've got it cloned or downloaded and unzipped,
 
-2. **Open up a command prompt** 
+2. **Open up a command prompt (only on Windows)** 
     1. <kbd>![windows key](http://i.stack.imgur.com/MB2Nl.jpg)</kbd>+<kbd>R</kbd>
     1. Type `cmd`
     1. Hit <kbd>Enter</kbd>
