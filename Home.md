@@ -55,7 +55,7 @@ Once you've got it cloned or downloaded and unzipped,
         2. `cd C:\Users\YourUserName\Downloads\JFoenix-master\JFoenix-master\`
     4. Hit <kbd>Enter</kbd>
 
-4. **Type `gradlew run` and hit enter (on linux and mac, type: `./gradle run`).**
+4. **Type `gradlew run` and hit enter (on linux and mac, type: `./gradlew run`).**
     1. (This uses the **gradle w**rapper to build JFoenix and then run the main demo. [Gradle] is a build system. The [gradle wrapper] automatically downloads the right version of gradle for you.)
 
 5. **Tadah!**
