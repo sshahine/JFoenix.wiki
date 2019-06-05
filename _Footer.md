@@ -1,1 +1,1 @@
-­
+[Wiki Index](https://github.com/jfoenixadmin/JFoenix/wiki)
