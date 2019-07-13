@@ -1,4 +1,11 @@
-Welcome to the JFoenix wiki!
+<h1 align="center">
+    <img src="http://www.jfoenix.com/img/logo-JFX.png">
+</h1>
+<p align="center">
+<sup>
+Welcome to the official JFoenix wiki
+</sup>
+</p>
 
 * [Basic Components](#basic-components)
 * [Advanced Components](#advanced-components)
