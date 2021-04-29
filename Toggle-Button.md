@@ -1,6 +1,6 @@
 # Toggle Button
-* [JFXToggleButton](#JFXButton)
-* [Styling JFXButton](#styling-jfxbutton)
+* [JFXToggleButton](#JFXToggleButton)
+* [Styling JFXButton](#styling-jfxtogglebutton)
 
 ## JFXToggleButton
 The `JFXToggleButton` is a [material design compliant](https://material.io/guidelines/components/selection-controls.html#selection-controls-switch) implementation of a switch for JavaFX.
