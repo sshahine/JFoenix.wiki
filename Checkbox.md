@@ -8,7 +8,7 @@ The `JFXCheckBox` is a [material design compliant](https://material.io/guideline
 ![Alt text](http://jfoenix.com/gif/checkbox.gif "Check Box Demo")
 
 ## Styling JFXCheckBox
-`JFXCheckBox` uses the the default style class `.jfx-check-box` and defines the following CSS properties. 
+`JFXCheckBox` uses the default style class `.jfx-check-box` and defines the following CSS properties. 
 
 | CSS Property  | Values        | Default|
 | ------------- |:-------------:| -----: |
