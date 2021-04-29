@@ -8,7 +8,7 @@ The `JFXButton` is a [material design compliant](https://material.io/guidelines/
 ![Alt text](http://jfoenix.com/gif/button.gif "Button Demo")
 
 ## Styling JFXButton
-`JFXButton` uses the the default style class `.jfx-button` and defines the following CSS properties. 
+`JFXButton` uses the default style class `.jfx-button` and defines the following CSS properties. 
 
 | CSS Property  | Values        | Default|
 | ------------- |:-------------:| -----: |
