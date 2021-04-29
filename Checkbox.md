@@ -22,7 +22,7 @@ The `JFXCheckBox` is a [material design compliant](https://material.io/guideline
 }
 
 /* Styling checkmark */
-.jfx-check-box .mark{
+.jfx-check-box .mark {
      -fx-border-color: white;
 }
 ```
