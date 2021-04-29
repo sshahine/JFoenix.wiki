@@ -8,7 +8,7 @@ The `JFXSlider` is a [material design compliant](https://material.io/guidelines/
 ![Alt text](http://jfoenix.com/gif/slider.gif "Slider Demo")
 
 ## Styling JFXSlider
-`JFXSlider` uses the the default style class `.jfx-slider` and defines the following CSS properties. 
+`JFXSlider` uses the default style class `.jfx-slider` and defines the following CSS properties. 
 
 | CSS Property  | Values        | Default|
 | ------------- |:-------------:| -----: |
