@@ -8,7 +8,7 @@ The `JFXToggleButton` is a [material design compliant](https://material.io/guide
 ![Alt text](http://jfoenix.com/gif/toggle-button.gif "Toggle Button Demo")
 
 ## Styling JFXToggleButton
-`JFXToggleButton` uses the the default style class `.jfx-toggle-button,` and defines the following CSS properties. 
+`JFXToggleButton` uses the default style class `.jfx-toggle-button,` and defines the following CSS properties. 
 
 | CSS Property  | Values        | Default|
 | ------------- |:-------------:| -----: |
