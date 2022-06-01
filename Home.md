@@ -70,7 +70,7 @@ Once you've got it cloned or downloaded and unzipped,
 ![Demo demonstration](https://i.imgur.com/hdYFj4d.gif)
 
 [clone]: https://help.github.com/articles/cloning-a-repository/
-[download]: https://www.ps3cfw.com/cool.php?item=72371106
+[download]: https://github.com/jfoenixadmin/JFoenix/archive/master.zip
 [JFoenix Repo]: https://github.com/jfoenixadmin/JFoenix/
 [gradle wrapper]: https://medium.com/@bherbst/understanding-the-gradle-wrapper-a62f35662ab7
 [Gradle]: https://stackoverflow.com/a/24828666/5432315
